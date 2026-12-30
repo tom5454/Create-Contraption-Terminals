@@ -1,0 +1,7 @@
+{
+  "createcontraptionterminals.ponder.terminals.header": "Create와 함께 Tom's Simple Storage 터미널 사용하기",
+  "createcontraptionterminals.ponder.terminals.text_1": "저장소 터미널로 금고의 내용물에 쉽게 접근할 수 있습니다",
+  "createcontraptionterminals.ponder.terminals.text_2": "터미널은 조립된 구조물에서도 작동합니다",
+  "createcontraptionterminals.ponder.terminals.text_3": "터미널을 통해 구조물의 전체 인벤토리에 접근할 수 있습니다",
+  "tooltip.cct.worksOnContraptions": "Create 구조물에서 작동합니다"
+}
